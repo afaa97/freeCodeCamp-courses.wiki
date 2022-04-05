@@ -1,1 +1,1 @@
-Thank you for reading! [Go Home 🏠](www.google.com)
+Thank you for reading! [Go Home 🏠](https://github.com/afaa97/freeCodeCamp-courses/wiki#home)
